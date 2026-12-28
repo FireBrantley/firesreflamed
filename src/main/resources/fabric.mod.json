@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "firesreflamed",
+	"version": "${version}",
+	"name": "FiresReflamed",
+	"description": "Step into Fire's Tool Workshop! Here you'll find new ores, blocks, armors, and all!",
+	"authors": [
+		"Fire_Brantley"
+	],
+	"contributors": [
+		"piecrusher65"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/reflamed",
+		"sources": "https://github.com/FireBrantley/FiresReflamed"
+	},
+	"license": "Polyform-Shield-1.0.0",
+	"icon": "assets/firesreflamed/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.github.firebrantley.firesreflamed.FiresReflamed"
+		],
+		"fabric-datagen": [
+			"io.github.firebrantley.firesreflamed.FiresReflamedDataGenerator"
+		],
+		"client": [
+			"io.github.firebrantley.firesreflamed.FiresReflamedClient"
+		]
+	},
+	"mixins": [
+		"firesreflamed.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
