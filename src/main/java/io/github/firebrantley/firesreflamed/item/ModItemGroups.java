@@ -1,7 +1,9 @@
 package io.github.firebrantley.firesreflamed.item;
 
 import io.github.firebrantley.firesreflamed.FiresReflamed;
+import io.github.firebrantley.firesreflamed.block.ModBlocks;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.minecraft.block.Blocks;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
 import net.minecraft.registry.Registries;
@@ -16,6 +18,16 @@ public class ModItemGroups {
                     .displayName(Text.translatable("itemgroup.firesreflamed.example_tab"))
                     .entries((displayContext, entries) -> {
                         entries.add(ModItems.EXAMPLE_ITEM);
+                        entries.add(ModBlocks.EXAMPLE_BLOCK);
+                        entries.add(ModItems.EXAMPLE_SHOVEL);
+                        entries.add(ModItems.EXAMPLE_PICKAXE);
+                        entries.add(ModItems.EXAMPLE_AXE);
+                        entries.add(ModItems.EXAMPLE_HOE);
+                        entries.add(ModItems.EXAMPLE_SWORD);
+                        entries.add(ModItems.EXAMPLE_HELMET);
+                        entries.add(ModItems.EXAMPLE_CHESTPLATE);
+                        entries.add(ModItems.EXAMPLE_LEGGINGS);
+                        entries.add(ModItems.EXAMPLE_BOOTS);
                     }).build());
 
     public static void registerModItemGroups() {

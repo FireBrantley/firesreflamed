@@ -2,5 +2,16 @@
   "itemgroup.firesreflamed.example_tab": "Example Tab",
 
   "item.firesreflamed.example_item": "Example Item",
-  "block.firesreflamed.example_block": "Example Block"
+  "block.firesreflamed.example_block": "Example Block",
+
+  "item.firesreflamed.example_shovel": "Example Shovel",
+  "item.firesreflamed.example_pickaxe": "Example Pickaxe",
+  "item.firesreflamed.example_axe": "Example Axe",
+  "item.firesreflamed.example_hoe": "Example Hoe",
+  "item.firesreflamed.example_sword": "Example Sword",
+
+  "item.firesreflamed.example_helmet": "Example Helmet",
+  "item.firesreflamed.example_chestplate": "Example Chestplate",
+  "item.firesreflamed.example_leggings": "Example Leggings",
+  "item.firesreflamed.example_boots": "Example Boots"
 }
