@@ -1,5 +1,6 @@
 package io.github.firebrantley.firesreflamed.datagen;
 
+import io.github.firebrantley.firesreflamed.block.ModBlocks;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 import io.github.firebrantley.firesreflamed.item.ModItems;
@@ -39,6 +40,7 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(ModItems.EXAMPLE_BOOTS);
 
         getOrCreateTagBuilder(ModTags.Items.EXAMPLE_ITEMS)
-                .add(ModItems.EXAMPLE_ITEM);
+                .add(ModItems.EXAMPLE_ITEM)
+                .add(ModBlocks.EXAMPLE_BLOCK.asItem());
     }
 }

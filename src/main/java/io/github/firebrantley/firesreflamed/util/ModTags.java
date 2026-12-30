@@ -22,11 +22,11 @@ public class ModTags {
     }
 
     public static class Items {
-        public static final TagKey<Item> EXAMPLE_ITEMS = createTag(
+        public static final TagKey<Item> EXAMPLE_ITEMS = createItemTag(
                 "example_items"
         );
 
-        private static TagKey<Item> createTag(String name) {
+        private static TagKey<Item> createItemTag(String name) {
             return TagKey.of(RegistryKeys.ITEM, Identifier.of(FiresReflamed.MOD_ID, name));
         }
     }

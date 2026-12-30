@@ -48,9 +48,9 @@ public class ModItems {
                 .attributeModifiers(SwordItem.createAttributeModifiers(m, baseDamage, speed))));
     }
 
-    private static Item armorPiece(String name, RegistryEntry<ArmorMaterial> mat, ArmorItem.Type type, int durabilityMultiplier) {
-        return registerItem(name, new ArmorItem(mat, type, new Item.Settings()
-                .maxDamage(ArmorItem.Type.HELMET.getMaxDamage(durabilityMultiplier))));
+    private static Item armorPiece(String name, RegistryEntry<ArmorMaterial> material, ArmorItem.Type type, int durabilityMultiplier) {
+        return registerItem(name, new ArmorItem(material, type, new Item.Settings()
+                .maxDamage(type.getMaxDamage(durabilityMultiplier))));
     }
 
     private static Item registerItem(String name, Item item) {
