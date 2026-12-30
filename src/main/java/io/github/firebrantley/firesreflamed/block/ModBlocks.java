@@ -23,14 +23,11 @@ public class ModBlocks {
 
     private static Block registerBlock(String name, Block block) {
         registerBlockItem(name, block);
-        return Registry.register(
-                Registries.BLOCK,
-                Identifier.of(
-                        FiresReflamed.MOD_ID,
-                        name
-                ),
-                block
-        );
+        return registerBlockNoItem(name, block);
+    }
+
+    private static Block registerBlockNoItem(String name, Block block) {
+        return Registry.register(Registries.BLOCK, FiresReflamed.id(name), block);
     }
 
     private static void registerBlockItem(String name, Block block) {
