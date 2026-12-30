@@ -12,7 +12,7 @@
 	],
 	"contact": {
 		"homepage": "https://modrinth.com/mod/reflamed",
-		"sources": "https://github.com/FireBrantley/FiresReflamed"
+		"sources": "https://github.com/FireBrantley/firesreflamed"
 	},
 	"license": "Polyform-Shield-1.0.0",
 	"icon": "assets/firesreflamed/icon.png",

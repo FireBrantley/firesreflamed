@@ -5,7 +5,6 @@ import net.minecraft.block.Block;
 import net.minecraft.item.Item;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.tag.TagKey;
-import net.minecraft.util.Identifier;
 
 public class ModTags {
     public static class Blocks {
@@ -17,7 +16,7 @@ public class ModTags {
         );
 
         private static TagKey<Block> createTag(String name) {
-            return TagKey.of(RegistryKeys.BLOCK, Identifier.of(FiresReflamed.MOD_ID, name));
+            return TagKey.of(RegistryKeys.BLOCK, FiresReflamed.id(name));
         }
     }
 
@@ -27,7 +26,7 @@ public class ModTags {
         );
 
         private static TagKey<Item> createItemTag(String name) {
-            return TagKey.of(RegistryKeys.ITEM, Identifier.of(FiresReflamed.MOD_ID, name));
+            return TagKey.of(RegistryKeys.ITEM, FiresReflamed.id(name));
         }
     }
 }

@@ -8,7 +8,6 @@ import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.sound.SoundEvents;
-import net.minecraft.util.Identifier;
 import net.minecraft.util.Util;
 
 import java.util.EnumMap;
@@ -31,11 +30,7 @@ public class ModArmorMaterials {
                             20,
                             SoundEvents.ITEM_ARMOR_EQUIP_DIAMOND,
                             () -> Ingredient.ofItems(ModItems.EXAMPLE_ITEM),
-                            List.of(new ArmorMaterial.Layer(Identifier.of(
-                                    FiresReflamed.MOD_ID,
-                                    "example")
-                                    )
-                            ),
+                            List.of(new ArmorMaterial.Layer(FiresReflamed.id("example"))),
                             0,
                             0
                     )
@@ -43,6 +38,6 @@ public class ModArmorMaterials {
 
 
     public static RegistryEntry<ArmorMaterial> registerArmorMaterial(String name, Supplier<ArmorMaterial> material) {
-        return Registry.registerReference(Registries.ARMOR_MATERIAL, Identifier.of(FiresReflamed.MOD_ID, name), material.get());
+        return Registry.registerReference(Registries.ARMOR_MATERIAL, FiresReflamed.id(name), material.get());
     }
 }
