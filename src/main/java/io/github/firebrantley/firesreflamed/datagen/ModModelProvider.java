@@ -29,9 +29,9 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ModItems.EXAMPLE_HOE, Models.HANDHELD);
         itemModelGenerator.register(ModItems.EXAMPLE_SWORD, Models.HANDHELD);
 
-        itemModelGenerator.registerArmor(((ArmorItem) ModItems.EXAMPLE_HELMET));
-        itemModelGenerator.registerArmor(((ArmorItem) ModItems.EXAMPLE_CHESTPLATE));
-        itemModelGenerator.registerArmor(((ArmorItem) ModItems.EXAMPLE_LEGGINGS));
-        itemModelGenerator.registerArmor(((ArmorItem) ModItems.EXAMPLE_BOOTS));
+        itemModelGenerator.registerArmor(ModItems.EXAMPLE_HELMET);
+        itemModelGenerator.registerArmor(ModItems.EXAMPLE_CHESTPLATE);
+        itemModelGenerator.registerArmor(ModItems.EXAMPLE_LEGGINGS);
+        itemModelGenerator.registerArmor(ModItems.EXAMPLE_BOOTS);
     }
 }

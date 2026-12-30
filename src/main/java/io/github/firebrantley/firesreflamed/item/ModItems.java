@@ -5,7 +5,6 @@ import net.minecraft.item.*;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.registry.entry.RegistryEntry;
-import net.minecraft.util.Identifier;
 
 public class ModItems {
     public static final Item EXAMPLE_ITEM = item("example_item");
@@ -14,10 +13,10 @@ public class ModItems {
     public static final Item EXAMPLE_AXE = axe("example_axe", ModToolMaterials.EXAMPLE, 5, -3.0F);
     public static final Item EXAMPLE_HOE = hoe("example_hoe", ModToolMaterials.EXAMPLE, 0, -3.0F);
     public static final Item EXAMPLE_SWORD = sword("example_sword", ModToolMaterials.EXAMPLE, 3, -2.4F);
-    public static final Item EXAMPLE_HELMET = armorPiece("example_helmet", ModArmorMaterials.EXAMPLE_ITEM_ARMOR_MATERIAL, ArmorItem.Type.HELMET, 15);
-    public static final Item EXAMPLE_CHESTPLATE = armorPiece("example_chestplate", ModArmorMaterials.EXAMPLE_ITEM_ARMOR_MATERIAL, ArmorItem.Type.CHESTPLATE, 15);
-    public static final Item EXAMPLE_LEGGINGS = armorPiece("example_leggings", ModArmorMaterials.EXAMPLE_ITEM_ARMOR_MATERIAL, ArmorItem.Type.LEGGINGS, 15);
-    public static final Item EXAMPLE_BOOTS = armorPiece("example_boots", ModArmorMaterials.EXAMPLE_ITEM_ARMOR_MATERIAL, ArmorItem.Type.BOOTS, 15);
+    public static final ArmorItem EXAMPLE_HELMET = armorPiece("example_helmet", ModArmorMaterials.EXAMPLE_ITEM_ARMOR_MATERIAL, ArmorItem.Type.HELMET);
+    public static final ArmorItem EXAMPLE_CHESTPLATE = armorPiece("example_chestplate", ModArmorMaterials.EXAMPLE_ITEM_ARMOR_MATERIAL, ArmorItem.Type.CHESTPLATE);
+    public static final ArmorItem EXAMPLE_LEGGINGS = armorPiece("example_leggings", ModArmorMaterials.EXAMPLE_ITEM_ARMOR_MATERIAL, ArmorItem.Type.LEGGINGS);
+    public static final ArmorItem EXAMPLE_BOOTS = armorPiece("example_boots", ModArmorMaterials.EXAMPLE_ITEM_ARMOR_MATERIAL, ArmorItem.Type.BOOTS);
 
     private static Item item(String name) {
         return registerItem(name, new Item(new Item.Settings()));
@@ -48,13 +47,12 @@ public class ModItems {
                 .attributeModifiers(SwordItem.createAttributeModifiers(m, baseDamage, speed))));
     }
 
-    private static Item armorPiece(String name, RegistryEntry<ArmorMaterial> material, ArmorItem.Type type, int durabilityMultiplier) {
-        return registerItem(name, new ArmorItem(material, type, new Item.Settings()
-                .maxDamage(type.getMaxDamage(durabilityMultiplier))));
+    private static ArmorItem armorPiece(String name, RegistryEntry<ArmorMaterial> material, ArmorItem.Type type) {
+        return registerItem(name, new ArmorItem(material, type, new Item.Settings()));
     }
 
-    private static Item registerItem(String name, Item item) {
-        return Registry.register(Registries.ITEM, Identifier.of(FiresReflamed.MOD_ID, name), item);
+    private static <T extends Item> T registerItem(String name, T item) {
+        return Registry.register(Registries.ITEM, FiresReflamed.id(name), item);
     }
 
     public static void registerModItems() {
